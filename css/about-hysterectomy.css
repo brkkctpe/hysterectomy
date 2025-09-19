@@ -1,0 +1,697 @@
+/* screen - about-hysterectomy */
+
+.about-hysterectomy {
+  align-items: flex-end;
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  height: 4686px;
+  overflow: hidden;
+  width: 1920px;
+}
+
+.about-hysterectomy .flex-col {
+  flex-direction: column;
+  margin-right: -235px;
+  min-height: 2259px;
+  width: 2155px;
+}
+
+.about-hysterectomy .path-45 {
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-top: 0;
+  object-fit: cover;
+  width: 3.49px;
+}
+
+.about-hysterectomy .book-consultation {
+  bottom: calc(27.27% - 5px);
+  height: 18px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: calc(49.22% - 65px);
+  white-space: nowrap;
+  width: 132px;
+}
+
+.about-hysterectomy .review-my-case {
+  bottom: calc(27.27% - 5px);
+  height: 18px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: calc(48.55% - 59px);
+  white-space: nowrap;
+  width: 122px;
+}
+
+.about-hysterectomy .navbar {
+  height: 88px;
+  position: relative;
+  width: 1920px;
+}
+
+.about-hysterectomy .navbar-link-place {
+  left: 416px;
+}
+
+.about-hysterectomy .navbar-link-about-hysterectomy {
+  left: 492px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .navbar-link-uterus-sparing-alternatives {
+  left: 677px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .navbar-link-meet-dr-seckin {
+  left: 916px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .navbar-link-patient-stories {
+  left: 1062px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .navbar-link-faq {
+  left: 1203px;
+}
+
+.about-hysterectomy .navbar-link-international-patients {
+  left: 1265px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .navbar-link-consultation-services {
+  left: 1458px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .navbar-link-blog {
+  left: 1654px;
+}
+
+.about-hysterectomy .navbar-link-place-1 {
+  left: 1719px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .group-23 {
+  background-image: url(../img/group-22-1-1x-png@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 22px;
+  left: 20px;
+  position: absolute;
+  top: 0;
+  width: 24px;
+}
+
+.about-hysterectomy .group-25 {
+  background-image: url(../img/group-24-1-1x-png@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.about-hysterectomy .overlap-group5 {
+  align-items: flex-start;
+  background-image: url(../img/adfssf90425@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  display: flex;
+  gap: 28px;
+  height: 367px;
+  min-width: 1920px;
+  padding: 54px 0;
+}
+
+.about-hysterectomy .group-328 {
+  height: 253px;
+  position: relative;
+  width: 108px;
+}
+
+.about-hysterectomy .rectangle-49 {
+  background: linear-gradient(191.83deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 0px 15px 15px 0px;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.about-hysterectomy .fast-contact-form {
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-l);
+  font-weight: 700;
+  height: 20px;
+  left: -99.06%;
+  letter-spacing: 0;
+  line-height: 39px;
+  position: absolute;
+  top: calc(46.35% - 9px);
+  transform: rotate(-90deg);
+  white-space: nowrap;
+  width: 161px;
+}
+
+.about-hysterectomy .flex-col-1 {
+  align-items: flex-start;
+  align-self: center;
+  gap: 24px;
+  margin-bottom: 21.5px;
+  min-height: 206px;
+  width: 809px;
+}
+
+.about-hysterectomy .hysterectomy-what-t {
+  letter-spacing: -1.14px;
+  line-height: 68px;
+  min-height: 127px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .a-complete-guide-to {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xl);
+  font-weight: 500;
+  letter-spacing: -0.38px;
+  line-height: 35px;
+  margin-left: 2px;
+  min-height: 56px;
+  width: 771px;
+}
+
+.about-hysterectomy .overlap-group {
+  align-self: flex-end;
+  height: 1230px;
+  margin-top: 99px;
+  position: relative;
+  width: 2114px;
+}
+
+.about-hysterectomy .doctors-may-recommen {
+  left: 927px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: 966px;
+  width: 676px;
+}
+
+.about-hysterectomy .ellipse-14 {
+  left: 928px;
+  top: 1019px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-15 {
+  left: 928px;
+  top: 1055px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-16 {
+  left: 928px;
+  top: 1090px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-17 {
+  left: 928px;
+  top: 1125px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-18 {
+  left: 928px;
+  top: 1160px;
+  width: 6px;
+}
+
+.about-hysterectomy .line-5 {
+  height: 139px;
+  left: 930px;
+  top: 1022px;
+  width: 1px;
+}
+
+.about-hysterectomy .asfsfadsfdsfd {
+  height: 1190px;
+  left: 0;
+  mix-blend-mode: multiply;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 2114px;
+}
+
+.about-hysterectomy .vertical-closeup-sho {
+  height: 507px;
+  left: 927px;
+  object-fit: cover;
+  position: absolute;
+  top: 240px;
+  width: 351px;
+}
+
+.about-hysterectomy .what-is-ahysterectomy {
+  left: 311px;
+  letter-spacing: 0;
+  line-height: 49px;
+  position: absolute;
+  top: 163px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .when-it-isrecommended {
+  left: 311px;
+  letter-spacing: 0;
+  line-height: 49px;
+  position: absolute;
+  top: 987px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .a-hysterectomy-is-a {
+  left: 927px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: 142px;
+  width: 676px;
+}
+
+.about-hysterectomy .this-procedure-is-of {
+  left: 1308px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: 224px;
+  width: 260px;
+}
+
+.about-hysterectomy .path-59 {
+  height: 170px;
+  left: 195px;
+  object-fit: cover;
+  position: absolute;
+  top: 76px;
+  width: 102px;
+}
+
+.about-hysterectomy .line-6 {
+  height: 1px;
+  left: 644px;
+  top: 158px;
+  width: 194px;
+}
+
+.about-hysterectomy .line-7 {
+  height: 1px;
+  left: 644px;
+  top: 982px;
+  width: 194px;
+}
+
+.about-hysterectomy .group-124 {
+  background-image: url(../img/group-123@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 171px;
+  left: 162px;
+  position: absolute;
+  top: 900px;
+  width: 134px;
+}
+
+.about-hysterectomy .shutterstock_2083523809 {
+  align-self: center;
+  margin-left: 317.0px;
+  margin-top: 50px;
+  object-fit: cover;
+  width: 536px;
+}
+
+.about-hysterectomy .flex-row {
+  gap: 15px;
+  height: 1717px;
+  margin-right: -681px;
+  margin-top: 153px;
+  min-width: 2414px;
+}
+
+.about-hysterectomy .group-container {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: 811px;
+  min-height: 1155px;
+  width: 150px;
+}
+
+.about-hysterectomy .group-127 {
+  background-image: url(../img/group-126@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 174px;
+  margin-right: 0;
+  width: 135px;
+}
+
+.about-hysterectomy .group-131 {
+  background-image: url(../img/group-130@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 170px;
+  width: 150px;
+}
+
+.about-hysterectomy .flex-col-2 {
+  align-items: center;
+  align-self: flex-end;
+  gap: 12px;
+  min-height: 1686px;
+  width: 2249px;
+}
+
+.about-hysterectomy .overlap-group3 {
+  height: 1190px;
+  position: relative;
+  width: 2249px;
+}
+
+.about-hysterectomy .there-are-different {
+  left: 616px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: 36px;
+  width: 676px;
+}
+
+.about-hysterectomy .like-any-major-surge {
+  left: 616px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: 1018px;
+  width: 676px;
+}
+
+.about-hysterectomy .the-surgery-can-also {
+  left: 616px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: 222px;
+  width: 303px;
+}
+
+.about-hysterectomy .ellipse-19 {
+  left: 617px;
+  top: 88px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-20 {
+  left: 617px;
+  top: 124px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-21 {
+  left: 617px;
+  top: 159px;
+  width: 6px;
+}
+
+.about-hysterectomy .line-9 {
+  height: 71px;
+  left: 620px;
+  top: 92px;
+  width: 1px;
+}
+
+.about-hysterectomy .group-128 {
+  height: 41px;
+  left: 616px;
+  position: absolute;
+  top: 309px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-22 {
+  left: 0;
+  top: 0;
+  width: 100%;
+}
+
+.about-hysterectomy .ellipse-23 {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.about-hysterectomy .line-10 {
+  height: calc(100% - 6px);
+  left: 50.00%;
+  top: 4px;
+  width: 1px;
+}
+
+.about-hysterectomy .asfsfadsfdsfd-1 {
+  height: 1190px;
+  left: 135px;
+  mix-blend-mode: multiply;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 2114px;
+}
+
+.about-hysterectomy .types-ofhysterectomy {
+  left: 0;
+  letter-spacing: 0;
+  line-height: 49px;
+  position: absolute;
+  top: 56px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .risks-recovery {
+  left: 0;
+  letter-spacing: 0;
+  line-height: 49px;
+  position: absolute;
+  top: 1039px;
+  white-space: nowrap;
+}
+
+.about-hysterectomy .line-8 {
+  height: 1px;
+  left: 334px;
+  top: 51px;
+  width: 194px;
+}
+
+.about-hysterectomy .line-11 {
+  height: 1px;
+  left: 334px;
+  top: 1034px;
+  width: 194px;
+}
+
+.about-hysterectomy .fdshfgh23809 {
+  height: 601px;
+  left: 893px;
+  object-fit: cover;
+  position: absolute;
+  top: 207px;
+  width: 397px;
+}
+
+.about-hysterectomy .ellipse-24 {
+  left: 616px;
+  top: 1072px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-25 {
+  left: 616px;
+  top: 1108px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-26 {
+  left: 616px;
+  top: 1143px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-27 {
+  left: 616px;
+  top: 1177px;
+  width: 6px;
+}
+
+.about-hysterectomy .line-12 {
+  height: 103px;
+  left: 618px;
+  top: 1076px;
+  width: 1px;
+}
+
+.about-hysterectomy .flex-row-1 {
+  align-items: flex-start;
+  display: flex;
+  gap: 24px;
+  height: 484px;
+  margin-right: 341.0px;
+  min-width: 676px;
+}
+
+.about-hysterectomy .dgfh23809 {
+  align-self: flex-end;
+  height: 474px;
+  object-fit: cover;
+  width: 313px;
+}
+
+.about-hysterectomy .overlap-group4 {
+  height: 333px;
+  position: relative;
+  width: 339px;
+}
+
+.about-hysterectomy .recovery-most {
+  left: 0;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: 0;
+  width: 339px;
+}
+
+.about-hysterectomy .ellipse-28 {
+  left: 0;
+  top: 54px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-29 {
+  left: 0;
+  top: 158px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-30 {
+  left: 0;
+  top: 192px;
+  width: 6px;
+}
+
+.about-hysterectomy .ellipse-31 {
+  left: 0;
+  top: 298px;
+  width: 6px;
+}
+
+.about-hysterectomy .group-132 {
+  display: flex;
+  height: 336px;
+  margin-top: 224px;
+  width: 1920px;
+}
+
+.about-hysterectomy .group-83 {
+  background-color: var(--black);
+  flex: 1;
+  position: relative;
+  width: 1920px;
+}
+
+.about-hysterectomy .group-25-1 {
+  background-image: url(../img/group-24-2-1x-png@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.about-hysterectomy .path-41-1 {
+  height: 100%;
+  left: 1px;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.about-hysterectomy .ellipse {
+  background-color: var(--black);
+  border-radius: 3px;
+  height: 6px;
+  position: absolute;
+}
+
+.about-hysterectomy .flex {
+  align-items: flex-start;
+  display: flex;
+}
+
+.about-hysterectomy .flex-col-3 {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-hysterectomy .navbar-link {
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 40px;
+  white-space: nowrap;
+}

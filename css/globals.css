@@ -1,0 +1,306 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+@import url("https://fonts.googleapis.com/css?family=Manrope:500,400,700");
+/* The following line is used to measure usage of this code. You can remove it if you want. */
+@import url("https://px.animaapp.com/68c978f6a86760a353f11876.68c978f7a86760a353f11879.wTWVmsf.hcp.png");
+
+
+
+.screen a {
+  display: contents;
+  text-decoration: none;
+}
+
+.container-center-horizontal {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  pointer-events: none;
+  width: 100%;
+}
+
+.container-center-horizontal > * {
+  flex-shrink: 0;
+  pointer-events: auto;
+}
+
+input:focus {
+  outline: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.overlap-group2 {
+  background-color: var(--black);
+  height: 67px;
+  position: relative;
+  width: 1920px;
+}
+
+.rectangle-48 {
+  background: linear-gradient(79.66deg, rgba(15, 74, 109, 0) -0.04%, rgba(161, 248, 161, 0.22) 41.84%, rgba(228, 248, 161, 0) 94.42%);
+  height: 67px;
+  left: 0;
+  mix-blend-mode: lighten;
+  opacity: 0.34;
+  position: absolute;
+  top: 0;
+  width: 1920px;
+}
+
+.group-33 {
+  height: 15px;
+  left: 140px;
+  position: absolute;
+  top: 28px;
+  width: 205px;
+}
+
+.group-32 {
+  height: calc(100% - 1px);
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 14px;
+}
+
+.path-39 {
+  height: 2px;
+  object-fit: cover;
+  position: absolute;
+  right: 20.01%;
+  top: 20.22%;
+  width: 2px;
+}
+
+.path-40 {
+  height: 7px;
+  object-fit: cover;
+  position: absolute;
+  right: calc(49.19% - 3px);
+  top: calc(50.00% - 3px);
+  width: 7px;
+}
+
+.path-41 {
+  height: 100%;
+  left: 1px;
+  object-fit: cover;
+  position: absolute;
+  top: 1px;
+  width: 100%;
+}
+
+.path-42 {
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  right: calc(40.83% - 3px);
+  top: 1px;
+  width: 8px;
+}
+
+.path-43 {
+  height: 100%;
+  left: calc(21.06% - 2px);
+  object-fit: cover;
+  position: absolute;
+  top: 1px;
+  width: 11px;
+}
+
+.path-44 {
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  right: calc(21.31% - 3px);
+  top: 1px;
+  width: 13px;
+}
+
+.group-31 {
+  align-items: flex-end;
+  display: flex;
+  height: 100%;
+  justify-content: space-between;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 15px;
+}
+
+.path-46 {
+  height: 9.92px;
+  margin-bottom: 0;
+  margin-right: 0;
+  object-fit: cover;
+  width: 9.38px;
+}
+
+.path-47 {
+  height: calc(100% - 1px);
+  left: calc(40.64% - 6px);
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 14px;
+}
+
+.group-35 {
+  background: linear-gradient(263.64deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  height: 29px;
+  left: 692px;
+  position: absolute;
+  top: 18px;
+  width: 260px;
+}
+
+.group-36 {
+  background: linear-gradient(263.64deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  height: 29px;
+  left: 968px;
+  position: absolute;
+  top: 18px;
+  width: 260px;
+}
+
+.phone {
+  left: 1618px;
+  letter-spacing: 3.20px;
+  line-height: 16px;
+  position: absolute;
+  top: 29px;
+  white-space: nowrap;
+}
+
+.path-48 {
+  height: 17px;
+  left: 1594px;
+  object-fit: cover;
+  position: absolute;
+  top: 27px;
+  width: 13px;
+}
+
+.group-115 {
+  background: linear-gradient(76.52deg, #0f4a6d -1.08%, #5e9eb9 95.15%);
+  display: flex;
+  height: 88px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 1920px;
+}
+
+.rectangle-46 {
+  background: linear-gradient(76.52deg, rgba(15, 74, 109, 0) -1.08%, #e4f8a1 95.15%);
+  flex: 1;
+  mix-blend-mode: color-burn;
+  width: 1920px;
+}
+
+.group-29 {
+  background-image: url(../img/group-20-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 36px;
+  left: 140px;
+  position: absolute;
+  top: 28px;
+  width: 175px;
+}
+
+.rectangle-87 {
+  background: linear-gradient(82.45deg, rgba(15, 74, 109, 0) -62.03%, rgba(31, 127, 126, 0.33) 51.14%, rgba(228, 248, 161, 0) 169.48%);
+  height: 100%;
+  left: 0;
+  mix-blend-mode: lighten;
+  opacity: 0.34;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.address {
+  height: 53px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  right: 275px;
+  text-align: right;
+  top: calc(47.88% - 25px);
+  white-space: nowrap;
+  width: 149px;
+}
+
+.group-73 {
+  background-image: url(../img/group-20-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  bottom: calc(50.00% - 18px);
+  height: 36px;
+  left: 278px;
+  position: absolute;
+  width: 175px;
+}
+
+.group-74 {
+  height: 15px;
+  position: absolute;
+  right: calc(50.00% - 102px);
+  top: calc(42.89% - 6px);
+  width: 205px;
+}
+
+.path-42-1 {
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  right: calc(40.83% - 3px);
+  top: 0;
+  width: 8px;
+}
+
+.path-46-1 {
+  height: 9.92px;
+  margin-bottom: 0;
+  margin-right: 0;
+  object-fit: cover;
+  width: 9.38px;
+}
+
+.group-75 {
+  bottom: calc(43.33% - 8px);
+  display: flex;
+  gap: 10px;
+  height: 18px;
+  left: calc(49.71% - 87px);
+  position: absolute;
+  width: 174px;
+}
+
+.path-58 {
+  margin-bottom: 1.6px;
+  margin-left: -0.5px;
+  margin-top: -0.5px;
+  object-fit: cover;
+  width: 13.47px;
+}
+
+.phone-1 {
+  flex: 1;
+  letter-spacing: 3.20px;
+  line-height: 16px;
+  margin-bottom: -2px;
+  margin-right: -2px;
+  margin-top: 1.9px;
+  white-space: nowrap;
+}
+
+.line {
+  object-fit: cover;
+  position: absolute;
+}

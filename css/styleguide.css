@@ -1,0 +1,133 @@
+:root { 
+  --black: #000000;
+  --midnight-moss: #050505;
+  --nobel: #b1b1b1;
+  --onahau: #d0edff;
+  --royal-heath: #ae2a70;
+  --white: #ffffff;
+ 
+  --font-size-l: 18px;
+  --font-size-m: 16px;
+  --font-size-s: 14px;
+  --font-size-xl: 19px;
+  --font-size-xxl: 20px;
+  --font-size-xxxl: 37px;
+  --font-size-xxxxl: 57px;
+ 
+  --font-family-manrope: "Manrope", Helvetica;
+}
+.manrope-normal-white-16px {
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.manrope-normal-black-16px {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.manrope-bold-white-20px {
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-bold-white-16px {
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-bold-black-16px {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-bold-royal-heath-37px {
+  color: var(--royal-heath);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxxl);
+}
+
+.manrope-bold-royal-heath-37px-2 {
+  color: var(--royal-heath);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-bold-black-37px {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-bold-black-57px {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxxxl);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-normal-nobel-16px {
+  color: var(--nobel);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.manrope-bold-black-35px {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-bold-midnight-moss-18px {
+  color: var(--midnight-moss);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-l);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.manrope-normal-midnight-moss-16px {
+  color: var(--midnight-moss);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-m);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.manrope-normal-black-18px {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-l);
+}
+
+.manrope-bold-black-18px {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-l);
+  font-style: normal;
+  font-weight: 700;
+}

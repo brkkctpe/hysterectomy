@@ -1,0 +1,1905 @@
+/* screen - ana-sayfa */
+
+.ana-sayfa {
+  align-items: center;
+  background-color: var(--white);
+  display: flex;
+  flex-direction: column;
+  height: 7696px;
+  overflow: hidden;
+  width: 1920px;
+}
+
+.ana-sayfa .path-45 {
+  margin-bottom: 0;
+  margin-top: 0;
+  object-fit: cover;
+  width: 3.49px;
+}
+
+.ana-sayfa .book-consultation-1 {
+  bottom: calc(27.27% - 5px);
+  height: 18px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: calc(49.22% - 65px);
+  white-space: nowrap;
+  width: 132px;
+}
+
+.ana-sayfa .review-my-case-1 {
+  bottom: calc(27.27% - 5px);
+  height: 18px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: calc(48.55% - 59px);
+  white-space: nowrap;
+  width: 122px;
+}
+
+.ana-sayfa .overlap-group5 {
+  height: 88px;
+  position: relative;
+  width: 1920px;
+}
+
+.ana-sayfa .navbar {
+  height: 16px;
+  left: 416px;
+  position: absolute;
+  top: 40px;
+  width: 1360px;
+}
+
+.ana-sayfa .navbar-link-place {
+  left: 0;
+  width: 45px;
+}
+
+.ana-sayfa .navbar-link-about-hysterectomy {
+  height: calc(100% + 2px);
+  left: 76px;
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+  width: 146px;
+}
+
+.ana-sayfa .navbar-link-uterus-sparing-alternatives {
+  height: calc(100% + 2px);
+  left: calc(22.48% - 44px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+  width: 197px;
+}
+
+.ana-sayfa .navbar-link-meet-dr-seckin {
+  height: calc(100% + 2px);
+  left: calc(40.23% - 46px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+  width: 115px;
+}
+
+.ana-sayfa .navbar-link-patient-stories {
+  height: calc(100% + 2px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: calc(48.40% - 51px);
+  top: 0;
+  white-space: nowrap;
+  width: 106px;
+}
+
+.ana-sayfa .navbar-link-faq {
+  right: calc(40.56% - 14px);
+  width: 34px;
+}
+
+.ana-sayfa .navbar-link-international-patients {
+  height: calc(100% + 2px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: calc(29.60% - 45px);
+  top: 0;
+  white-space: nowrap;
+  width: 152px;
+}
+
+.ana-sayfa .navbar-link-consultation-services {
+  height: calc(100% + 2px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: 159px;
+  top: 0;
+  white-space: nowrap;
+  width: 157px;
+}
+
+.ana-sayfa .navbar-link-blog {
+  right: 86px;
+  width: 34px;
+}
+
+.ana-sayfa .navbar-link-place-1 {
+  height: calc(100% + 2px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  right: -2px;
+  top: 0;
+  white-space: nowrap;
+  width: 57px;
+}
+
+.ana-sayfa .group-23 {
+  background-image: url(../img/group-22-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 22px;
+  left: 20px;
+  position: absolute;
+  top: 0;
+  width: 24px;
+}
+
+.ana-sayfa .group-25 {
+  background-image: url(../img/group-24-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ana-sayfa .overlap-group3 {
+  align-items: flex-start;
+  background-image: url(../img/shutterstock-2342090425@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  min-height: 657px;
+  padding: 75px 113px;
+  width: 1920px;
+}
+
+.ana-sayfa .group-93 {
+  height: 125px;
+  opacity: 0;
+  position: relative;
+  transform: translate(25px, 0);
+  width: 695px;
+}
+
+.ana-sayfa .group-93.animate-enter {
+  animation: animate-enter-frames 0.20s ease 0.00s 1 normal forwards;
+  opacity: 0;
+  transform: translate(25px, 0);
+}
+
+@keyframes animate-enter-frames {
+  from{opacity: 0;
+transform: translate(25px, 0);
+}
+to{opacity: 1;
+transform: translate(0,0);
+}
+}
+
+.ana-sayfa .hysterectomy-may-not {
+  height: calc(100% + 2px);
+  left: 24px;
+  letter-spacing: -1.14px;
+  line-height: 68px;
+  position: absolute;
+  top: -6px;
+  white-space: nowrap;
+  width: calc(100% - 22px);
+}
+
+.ana-sayfa .text-1 {
+  height: 59px;
+  left: 0;
+  letter-spacing: -1.14px;
+  line-height: 68px;
+  top: -6px;
+  width: 31px;
+}
+
+.ana-sayfa .led-by-dr-tamer-sec {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xl);
+  font-weight: 500;
+  letter-spacing: -0.38px;
+  line-height: 35px;
+  margin-left: 26px;
+  margin-top: 20px;
+  min-height: 56px;
+  opacity: 0;
+  transform: translate(25px, 0);
+  width: 771px;
+}
+
+.ana-sayfa .led-by-dr-tamer-sec.animate-enter1 {
+  animation: animate-enter1-frames 0.20s ease 0.00s 1 normal forwards;
+  opacity: 0;
+  transform: translate(25px, 0);
+}
+
+@keyframes animate-enter1-frames {
+  from{opacity: 0;
+transform: translate(25px, 0);
+}
+to{opacity: 1;
+transform: translate(0,0);
+}
+}
+
+.ana-sayfa .group-98 {
+  background: linear-gradient(243.53deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  height: 253px;
+  margin-left: 27px;
+  margin-top: 52px;
+  opacity: 0;
+  position: relative;
+  transform: translate(0, 25px);
+  width: 508px;
+}
+
+.ana-sayfa .group-98.animate-enter2 {
+  animation: animate-enter2-frames 0.20s ease 0.00s 1 normal forwards;
+  opacity: 0;
+  transform: translate(0, 25px);
+}
+
+@keyframes animate-enter2-frames {
+  from{opacity: 0;
+transform: translate(0, 25px);
+}
+to{opacity: 1;
+transform: translate(0,0);
+}
+}
+
+.ana-sayfa .select-your-country {
+  height: 18px;
+  left: calc(47.03% - 65px);
+  letter-spacing: -0.32px;
+  line-height: 27px;
+  position: absolute;
+  top: calc(15.11% - 3px);
+  white-space: nowrap;
+  width: 138px;
+}
+
+.ana-sayfa .group-96 {
+  background-color: var(--white);
+  border-radius: 24px;
+  bottom: calc(43.52% - 16px);
+  height: 37px;
+  left: 70px;
+  position: absolute;
+  width: 245px;
+}
+
+.ana-sayfa .your-full-name {
+  background-color: transparent;
+  border: 0;
+  bottom: calc(31.58% - 6px);
+  height: 18px;
+  left: 21px;
+  letter-spacing: -0.32px;
+  line-height: 27px;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 100px;
+}
+
+.ana-sayfa .your-full-name::placeholder {
+  color: #b1b1b199;
+}
+
+.ana-sayfa .group-97 {
+  background-image: url(../img/path-544@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  display: flex;
+  height: 37px;
+  justify-content: space-between;
+  left: 70px;
+  position: absolute;
+  top: calc(32.41% - 12px);
+  width: 349px;
+}
+
+.ana-sayfa .place {
+  height: 18px;
+  letter-spacing: -0.32px;
+  line-height: 27px;
+  margin-left: 21px;
+  margin-top: -7.1px;
+  white-space: nowrap;
+  width: 94px;
+}
+
+.ana-sayfa .path-49 {
+  align-self: flex-end;
+  height: 8.28px;
+  margin-bottom: -3.9px;
+  margin-right: 19.6px;
+  object-fit: cover;
+  width: 15.15px;
+}
+
+.ana-sayfa .group-95 {
+  background-color: var(--white);
+  border-radius: 24px;
+  bottom: calc(43.52% - 16px);
+  height: 37px;
+  position: absolute;
+  right: calc(21.71% - 21px);
+  width: 98px;
+}
+
+.ana-sayfa .text-2 {
+  height: 18px;
+  left: 14px;
+  letter-spacing: -0.32px;
+  line-height: 27px;
+  top: calc(39.47% - 7px);
+  width: 42px;
+}
+
+.ana-sayfa .path-50 {
+  bottom: calc(49.38% - 4px);
+  height: 8px;
+  object-fit: cover;
+  position: absolute;
+  right: calc(23.71% - 4px);
+  width: 15px;
+}
+
+.ana-sayfa .group-94 {
+  background-color: #124a6d;
+  border-radius: 24px;
+  bottom: calc(19.44% - 7px);
+  cursor: pointer;
+  height: 37px;
+  left: 70px;
+  position: absolute;
+  transition: all 0.2s ease;
+  width: 349px;
+}
+
+.ana-sayfa .group-94:hover {
+  background-color: #fff
+}
+
+.ana-sayfa .continue {
+  height: 18px;
+  left: calc(48.42% - 31px);
+  letter-spacing: -0.32px;
+  line-height: 27px;
+  position: absolute;
+  top: calc(39.47% - 7px);
+  white-space: nowrap;
+  width: 64px;
+}
+
+.ana-sayfa .group-121 {
+  height: 573px;
+  margin-top: 232px;
+  position: relative;
+  width: 884px;
+}
+
+.ana-sayfa .ts {
+  height: 100%;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 404px;
+}
+
+.ana-sayfa .group-99 {
+  bottom: 64px;
+  height: 296px;
+  position: absolute;
+  right: 0;
+  width: 396px;
+}
+
+.ana-sayfa .over-30-years-of-sur {
+  bottom: 2.53%;
+  height: 298px;
+  left: 18px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  width: calc(100% - 16px);
+}
+
+.ana-sayfa .ellipse-1 {
+  top: 7px;
+}
+
+.ana-sayfa .ellipse-10 {
+  top: 42px;
+}
+
+.ana-sayfa .ellipse-11 {
+  top: calc(26.64% - 2px);
+}
+
+.ana-sayfa .ellipse-12 {
+  bottom: calc(48.79% - 3px);
+}
+
+.ana-sayfa .ellipse-13 {
+  bottom: 36px;
+}
+
+.ana-sayfa .meet-dr-sekin {
+  height: 39px;
+  letter-spacing: 0;
+  line-height: 49px;
+  position: absolute;
+  right: 120px;
+  top: calc(14.98% - 6px);
+  white-space: nowrap;
+  width: 276px;
+}
+
+.ana-sayfa .span-1 {
+  color: var(--midnight-moss);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxxl);
+  font-weight: 700;
+}
+
+.ana-sayfa .a-world-renowned-ex {
+  height: 53px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  right: 33px;
+  top: calc(24.13% - 13px);
+  width: 361px;
+}
+
+.ana-sayfa .overlap-group {
+  height: 1744px;
+  margin-top: 232px;
+  position: relative;
+  width: 1920px;
+}
+
+.ana-sayfa .group-136 {
+  background-color: #cbdcea;
+  display: flex;
+  height: 1147px;
+  left: 0;
+  position: absolute;
+  top: 340px;
+  width: 1920px;
+}
+
+.ana-sayfa .rectangle-93 {
+  background: linear-gradient(62.22deg, rgba(15, 74, 109, 0) -14.76%, rgba(255, 185, 255, 0.62) 53.1%, rgba(228, 248, 161, 0) 124.06%);
+  flex: 1;
+  margin-bottom: 0;
+  margin-top: 15.0px;
+  mix-blend-mode: lighten;
+  opacity: 0.62;
+  width: 1920px;
+}
+
+.ana-sayfa .rectangle-73 {
+  background-color: #0f4a6d;
+  height: 476px;
+  left: 278px;
+  position: absolute;
+  top: 1268px;
+  width: 1364px;
+}
+
+.ana-sayfa .shutterstock_2342090425 {
+  height: 356px;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 1920px;
+}
+
+.ana-sayfa .group-42 {
+  background: linear-gradient(264.59deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 22px;
+  height: 44px;
+  left: 728px;
+  position: absolute;
+  top: 194px;
+  width: 465px;
+}
+
+.ana-sayfa .uterus-sparing-alte {
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: 50px;
+  font-weight: 400;
+  left: 554px;
+  line-height: 50px;
+  text-align: center;
+  top: 112px;
+  width: 814px;
+}
+
+.ana-sayfa .span0 {
+  color: var(--black);
+  font-weight: 700;
+}
+
+.ana-sayfa .span1 {
+  font-size: 30px;
+}
+
+.ana-sayfa .group-48 {
+  background: linear-gradient(258.91deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  height: 29px;
+  left: 886px;
+  position: absolute;
+  top: 1637px;
+  width: 148px;
+}
+
+.ana-sayfa .group-47-1 {
+  gap: 1.1px;
+  justify-content: flex-end;
+  left: 14px;
+  width: calc(100% - 32px);
+}
+
+.ana-sayfa .learn-more {
+  flex: 1;
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-bottom: 15px;
+  margin-top: -17px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ana-sayfa .group-43 {
+  height: 11.16px;
+  margin-top: 0.5px;
+  position: relative;
+  width: 11.16px;
+}
+
+.ana-sayfa .path {
+  height: 100%;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ana-sayfa .line-1 {
+  height: calc(100% + 1px);
+  left: 0;
+  top: 0;
+  width: calc(100% + 1px);
+}
+
+.ana-sayfa .comparative-outcomes {
+  left: 848px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  text-align: center;
+  top: 1337px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .myomectomy {
+  left: 555px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  text-align: center;
+  top: 1392px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .criteria-1criteria-2criteria-3 {
+  left: 435px;
+  letter-spacing: 0;
+  line-height: 55px;
+  position: absolute;
+  text-align: center;
+  top: 1452px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .x {
+  left: 601px;
+  letter-spacing: 0;
+  line-height: 55px;
+  position: absolute;
+  text-align: center;
+  top: 1452px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .x-1 {
+  left: 955px;
+  letter-spacing: 0;
+  line-height: 55px;
+  position: absolute;
+  text-align: center;
+  top: 1452px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .ok {
+  left: 1279px;
+  letter-spacing: 0;
+  line-height: 55px;
+  position: absolute;
+  text-align: center;
+  top: 1452px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .endometrial-ablation {
+  left: 880px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  text-align: center;
+  top: 1392px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .lap-excisi-surgery {
+  left: 1215px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  text-align: center;
+  top: 1392px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .path-52 {
+  height: 1px;
+  left: 554px;
+  object-fit: cover;
+  position: absolute;
+  top: 1393px;
+  width: 812px;
+}
+
+.ana-sayfa .path-53 {
+  height: 1px;
+  left: 434px;
+  object-fit: cover;
+  position: absolute;
+  top: 1506px;
+  width: 932px;
+}
+
+.ana-sayfa .path-54 {
+  height: 1px;
+  left: 434px;
+  object-fit: cover;
+  position: absolute;
+  top: 1561px;
+  width: 932px;
+}
+
+.ana-sayfa .model-female-reprodu {
+  height: 398px;
+  left: 761px;
+  object-fit: cover;
+  position: absolute;
+  top: 671px;
+  width: 398px;
+}
+
+.ana-sayfa .female-patient-lying-gynecological-chair {
+  height: 338px;
+  left: 391px;
+  object-fit: cover;
+  position: absolute;
+  top: 701px;
+  width: 338px;
+}
+
+.ana-sayfa .rectangle-82 {
+  background: linear-gradient(180deg, #ffffff 0%, #000000 100%);
+  height: 313px;
+  left: 761px;
+  mix-blend-mode: multiply;
+  position: absolute;
+  top: 756px;
+  width: 398px;
+}
+
+.ana-sayfa .rectangle-86 {
+  background: linear-gradient(180deg, #ffffff 0%, #000000 100%);
+  height: 282px;
+  left: 391px;
+  mix-blend-mode: multiply;
+  position: absolute;
+  top: 757px;
+  width: 338px;
+}
+
+.ana-sayfa .endometrial-ablation-1 {
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: 25px;
+  font-weight: 400;
+  left: 845px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  text-align: center;
+  top: 940px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .myomectomy-1 {
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxl);
+  font-weight: 400;
+  left: 493px;
+  letter-spacing: 0;
+  line-height: 22px;
+  position: absolute;
+  text-align: center;
+  top: 972px;
+  white-space: nowrap;
+}
+
+.ana-sayfa .group-100 {
+  background-image: url(../img/surgeons-hands-close-up-performing-surgery-surgeon-using-drill-m@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 338px;
+  left: 1191px;
+  position: absolute;
+  top: 701px;
+  width: 338px;
+}
+
+.ana-sayfa .rectangle-85 {
+  background: linear-gradient(180deg, #ffffff 0%, #000000 100%);
+  height: calc(100% - 56px);
+  left: 0;
+  mix-blend-mode: multiply;
+  position: absolute;
+  top: 56px;
+  width: 100%;
+}
+
+.ana-sayfa .laparoscopicexcision-surgery {
+  bottom: 45px;
+  color: var(--white);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-xxl);
+  font-weight: 400;
+  height: 44px;
+  letter-spacing: 0;
+  line-height: 22px;
+  position: absolute;
+  right: calc(46.24% - 70px);
+  text-align: center;
+  white-space: nowrap;
+  width: 152px;
+}
+
+.ana-sayfa .group-66 {
+  background: linear-gradient(256.63deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  height: 29px;
+  left: 899px;
+  position: absolute;
+  top: 988px;
+  width: 122px;
+}
+
+.ana-sayfa .group-63 {
+  bottom: calc(38.46% - 6px);
+  display: flex;
+  height: 16px;
+  justify-content: space-between;
+  left: 13px;
+  position: absolute;
+  width: calc(100% - 27px);
+}
+
+.ana-sayfa .read-more {
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-bottom: 15px;
+  margin-top: -17px;
+  text-align: center;
+  white-space: nowrap;
+  width: 82px;
+}
+
+.ana-sayfa .group-72 {
+  height: 78px;
+  left: 867px;
+  position: absolute;
+  top: 538px;
+  width: 188px;
+}
+
+.ana-sayfa .group-69 {
+  background: linear-gradient(225deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  bottom: 0;
+  height: 29px;
+  position: absolute;
+  right: calc(38.85% - 11px);
+  width: 29px;
+}
+
+.ana-sayfa .group-43-1 {
+  height: 11px;
+  left: calc(47.37% - 5px);
+  position: relative;
+  top: calc(50.00% - 6px);
+  width: 11px;
+}
+
+.ana-sayfa .group-68 {
+  bottom: 0;
+  height: 29px;
+  left: calc(38.85% - 11px);
+  position: absolute;
+  width: 29px;
+}
+
+.ana-sayfa .rectangle-84 {
+  background: linear-gradient(225deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transform: rotate(180deg);
+  width: 100%;
+}
+
+.ana-sayfa .group-67 {
+  height: 11px;
+  position: absolute;
+  right: calc(47.37% - 5px);
+  top: calc(50.00% - 6px);
+  transform: rotate(180deg);
+  width: 11px;
+}
+
+.ana-sayfa .path-51-2 {
+  height: 100%;
+  left: 0;
+  top: 0;
+  transform: rotate(-180deg);
+  width: 100%;
+}
+
+.ana-sayfa .line-1-2 {
+  height: calc(100% + 1px);
+  left: 0;
+  top: 0;
+  transform: rotate(-180deg);
+  width: calc(100% + 1px);
+}
+
+.ana-sayfa .treatments {
+  height: 37px;
+  left: 0;
+  letter-spacing: 0;
+  line-height: 106px;
+  position: absolute;
+  text-align: center;
+  top: -36px;
+  white-space: nowrap;
+  width: calc(100% + 2px);
+}
+
+.ana-sayfa .group-175 {
+  height: 47px;
+  margin-right: 0.19px;
+  margin-top: 156px;
+  position: relative;
+  width: 1038px;
+}
+
+.ana-sayfa .group-172 {
+  height: 100%;
+  left: calc(50.00% - 139px);
+  position: absolute;
+  top: 0;
+  width: 278px;
+}
+
+.ana-sayfa .group-6 {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ana-sayfa .rectangle-79 {
+  background: linear-gradient(262.96deg, rgba(252, 157, 207, 1) 2.27%, rgba(250, 119, 128, 1) 96.24%);
+  border-radius: 23px;
+  box-shadow: 0px 0px 20px #bc275862;
+  height: calc(100% - 1px);
+  left: 0;
+  opacity: 1.0;
+  position: absolute;
+  top: 1px;
+  width: calc(100% - 1px);
+}
+
+.ana-sayfa .group-59 {
+  background-image: url(../img/group-58-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ana-sayfa .book-consultation {
+  height: 22px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  right: calc(48.98% - 88px);
+  text-align: center;
+  top: 0;
+  white-space: nowrap;
+  width: 180px;
+}
+
+.ana-sayfa .group-174 {
+  height: 100%;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 278px;
+}
+
+.ana-sayfa .rectangle-79-1 {
+  background: linear-gradient(262.96deg, rgba(201, 90, 250, 1) 2.27%, rgba(147, 151, 232, 1) 96.24%);
+}
+
+.ana-sayfa .review-my-case {
+  height: 22px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  right: calc(49.17% - 78px);
+  text-align: center;
+  top: 0;
+  white-space: nowrap;
+  width: 158px;
+}
+
+.ana-sayfa .group-173 {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 278px;
+}
+
+.ana-sayfa .rectangle-79-2 {
+  background: linear-gradient(262.96deg, rgba(157, 204, 252, 1) 2.27%, rgba(110, 172, 155, 1) 96.24%);
+}
+
+.ana-sayfa .second-medical-opinion {
+  height: 22px;
+  left: 22px;
+  letter-spacing: 0;
+  line-height: 50px;
+  position: absolute;
+  text-align: center;
+  top: 0;
+  white-space: nowrap;
+  width: calc(100% - 44px);
+}
+
+.ana-sayfa .overlap-group-container {
+  align-items: flex-start;
+  display: flex;
+  margin-top: 158px;
+  min-width: 1364px;
+}
+
+.ana-sayfa .overlap-group6 {
+  background-image: url(../img/video@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 252px;
+  position: relative;
+  width: 443px;
+}
+
+.ana-sayfa .rectangle-7 {
+  background-color: var(--black);
+  height: 252px;
+  left: 0;
+  opacity: 0.4;
+  position: absolute;
+  top: 0;
+  width: 443px;
+}
+
+.ana-sayfa .group-50 {
+  background-image: url(../img/group-49-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 48px;
+  left: 194px;
+  opacity: 0.3;
+  position: absolute;
+  top: 102px;
+  width: 68px;
+}
+
+.ana-sayfa .overlap-group1 {
+  height: 252px;
+  margin-left: 18px;
+  position: relative;
+  width: 443px;
+}
+
+.ana-sayfa .video {
+  height: 252px;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 442px;
+}
+
+.ana-sayfa .group-54 {
+  background-image: url(../img/group-49-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 48px;
+  left: 192px;
+  opacity: 0.3;
+  position: absolute;
+  top: 102px;
+  width: 68px;
+}
+
+.ana-sayfa .overlap-group4 {
+  background-image: url(../img/video-2@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 252px;
+  margin-left: 17px;
+  position: relative;
+  width: 443px;
+}
+
+.ana-sayfa .group-55 {
+  background-image: url(../img/group-49-1@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 48px;
+  left: 187px;
+  opacity: 0.3;
+  position: absolute;
+  top: 102px;
+  width: 68px;
+}
+
+.ana-sayfa .flex-row {
+  align-items: flex-start;
+  display: flex;
+  height: 18px;
+  margin-left: 15.0px;
+  margin-top: 12px;
+  min-width: 1013px;
+}
+
+.ana-sayfa .dr-seckin {
+  letter-spacing: 0;
+  line-height: 50px;
+  min-height: 18px;
+  min-width: 80px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ana-sayfa .patient-stories {
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-left: 363px;
+  min-height: 18px;
+  min-width: 114px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ana-sayfa .testomonials {
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-left: 352px;
+  min-height: 18px;
+  min-width: 104px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ana-sayfa .group-container {
+  align-items: flex-start;
+  display: flex;
+  gap: 358px;
+  margin-left: 1.0px;
+  margin-top: 40px;
+  min-width: 1025px;
+}
+
+.ana-sayfa .group-5 {
+  background: linear-gradient(254.28deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  height: 29px;
+  position: relative;
+  width: 103px;
+}
+
+.ana-sayfa .group-47 {
+  bottom: calc(38.46% - 6px);
+  display: flex;
+  height: 16px;
+  justify-content: space-between;
+  left: calc(48.52% - 34px);
+  position: absolute;
+  width: 69px;
+}
+
+.ana-sayfa .see-all {
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-bottom: 15px;
+  margin-top: -17px;
+  text-align: center;
+  white-space: nowrap;
+  width: 50px;
+}
+
+.ana-sayfa .path-51 {
+  height: 100%;
+  left: 1px;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ana-sayfa .bookbanner {
+  margin-top: 158px;
+  object-fit: cover;
+  width: 1920px;
+}
+
+.ana-sayfa .group-339 {
+  height: 395px;
+  margin-top: 157px;
+  position: relative;
+  width: 1364px;
+}
+
+.ana-sayfa .group-87 {
+  background-color: var(--onahau);
+  bottom: 1px;
+  display: flex;
+  height: 318px;
+  left: 0;
+  position: absolute;
+  width: 437px;
+}
+
+.ana-sayfa .rectangle-91 {
+  background: linear-gradient(61.02deg, rgba(15, 74, 109, 0) -52.31%, rgba(255, 185, 255, 0.77) 53.54%, rgba(228, 248, 161, 0) 164.22%);
+  flex: 1;
+  margin-right: 2px;
+  mix-blend-mode: lighten;
+  opacity: 0.77;
+  width: 435px;
+}
+
+.ana-sayfa .group-88 {
+  background-color: var(--onahau);
+  bottom: 1px;
+  display: flex;
+  height: 318px;
+  left: calc(50.00% - 219px);
+  position: absolute;
+  width: 438px;
+}
+
+.ana-sayfa .rectangle-92 {
+  background: linear-gradient(61.02deg, rgba(15, 74, 109, 0) -52.31%, rgba(255, 185, 255, 0.77) 53.54%, rgba(228, 248, 161, 0) 164.22%);
+  flex: 1;
+  margin-right: 3px;
+  mix-blend-mode: lighten;
+  opacity: 0.77;
+  width: 435px;
+}
+
+.ana-sayfa .group-89 {
+  background-color: var(--onahau);
+  bottom: 1px;
+  display: flex;
+  height: 318px;
+  position: absolute;
+  right: 0;
+  width: 437px;
+}
+
+.ana-sayfa .rectangle-93-1 {
+  background: linear-gradient(60.96deg, rgba(15, 74, 109, 0) -52.28%, rgba(255, 185, 255, 0.77) 53.55%, rgba(228, 248, 161, 0) 164.2%);
+  flex: 1;
+  margin-left: 3px;
+  mix-blend-mode: lighten;
+  opacity: 0.77;
+  width: 434px;
+}
+
+.ana-sayfa .for-international-patients {
+  height: 37px;
+  letter-spacing: 0;
+  line-height: 22px;
+  position: absolute;
+  right: calc(49.89% - 212px);
+  text-align: center;
+  top: 6px;
+  white-space: nowrap;
+  width: 424px;
+}
+
+.ana-sayfa .consultation {
+  height: 20px;
+  left: 161px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: calc(40.40% - 8px);
+  white-space: nowrap;
+  width: 112px;
+}
+
+.ana-sayfa .insurance {
+  height: 20px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  right: calc(49.96% - 43px);
+  top: calc(40.40% - 8px);
+  white-space: nowrap;
+  width: 87px;
+}
+
+.ana-sayfa .travel-assistance {
+  height: 20px;
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  right: 142px;
+  top: calc(40.40% - 8px);
+  white-space: nowrap;
+  width: 153px;
+}
+
+.ana-sayfa .get-your-case-review {
+  bottom: calc(39.91% - 27px);
+  height: 68px;
+  left: 101px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  text-align: center;
+  width: 237px;
+}
+
+.ana-sayfa .guidance-on-health-i {
+  bottom: calc(39.91% - 27px);
+  height: 68px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  right: calc(49.87% - 118px);
+  text-align: center;
+  width: 237px;
+}
+
+.ana-sayfa .from-flights-and-hot {
+  bottom: calc(39.91% - 27px);
+  height: 68px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  right: 99px;
+  text-align: center;
+  width: 237px;
+}
+
+.ana-sayfa .group-76 {
+  background: linear-gradient(262.28deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  bottom: calc(17.76% - 5px);
+  height: 29px;
+  left: 111px;
+  position: absolute;
+  width: 214px;
+}
+
+.ana-sayfa .group-47-2 {
+  gap: 11.1px;
+  justify-content: flex-end;
+  left: 20px;
+  width: calc(100% - 38px);
+}
+
+.ana-sayfa .request-consultation {
+  flex: 1;
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-bottom: 15px;
+  margin-top: -17px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ana-sayfa .group-77 {
+  background: linear-gradient(258.54deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  bottom: calc(17.76% - 5px);
+  height: 29px;
+  position: absolute;
+  right: calc(49.96% - 71px);
+  width: 143px;
+}
+
+.ana-sayfa .group-47-3 {
+  justify-content: space-between;
+  left: 20px;
+  width: calc(100% - 38px);
+}
+
+.ana-sayfa .learn-more-1 {
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-bottom: 15px;
+  margin-top: -17px;
+  text-align: center;
+  white-space: nowrap;
+  width: 84px;
+}
+
+.ana-sayfa .group-78 {
+  background: linear-gradient(258.61deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  bottom: calc(17.76% - 5px);
+  height: 29px;
+  position: absolute;
+  right: 146px;
+  width: 144px;
+}
+
+.ana-sayfa .group-47-4 {
+  justify-content: space-between;
+  left: 17px;
+  width: calc(100% - 35px);
+}
+
+.ana-sayfa .get-support {
+  letter-spacing: 0;
+  line-height: 50px;
+  margin-bottom: 15px;
+  margin-top: -17px;
+  text-align: center;
+  white-space: nowrap;
+  width: 88px;
+}
+
+.ana-sayfa .line-2 {
+  height: 1px;
+  left: 160px;
+  top: 44.67%;
+  width: 115px;
+}
+
+.ana-sayfa .line-3 {
+  height: 1px;
+  right: calc(49.92% - 43px);
+  top: 44.67%;
+  width: 87px;
+}
+
+.ana-sayfa .line-4 {
+  height: 1px;
+  right: 144px;
+  top: 44.67%;
+  width: 151px;
+}
+
+.ana-sayfa .group-338 {
+  align-self: flex-start;
+  height: 2011px;
+  margin-top: 227px;
+  position: relative;
+  width: 2198px;
+}
+
+.ana-sayfa .rectangle-97 {
+  background-color: #cbdceb;
+  height: 721px;
+  left: 0;
+  position: absolute;
+  top: 2px;
+  width: calc(100% - 278px);
+}
+
+.ana-sayfa .mask-group-1 {
+  height: 718px;
+  left: 0;
+  top: 5px;
+}
+
+.ana-sayfa .mask-group-2 {
+  height: 723px;
+  left: 278px;
+  top: 0;
+}
+
+.ana-sayfa .group-83 {
+  background-color: var(--black);
+  bottom: 0;
+  height: 336px;
+  left: 0;
+  position: absolute;
+  width: calc(100% - 278px);
+}
+
+.ana-sayfa .group-25-1 {
+  background-image: url(../img/group-24-2@1x.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ana-sayfa .shutterstock_2327677899 {
+  bottom: calc(45.54% - 114px);
+  height: 250px;
+  left: 278px;
+  object-fit: cover;
+  position: absolute;
+  width: 437px;
+}
+
+.ana-sayfa .shutterstock_2274133981 {
+  bottom: calc(45.54% - 114px);
+  height: 250px;
+  left: calc(42.10% - 184px);
+  object-fit: cover;
+  position: absolute;
+  width: 438px;
+}
+
+.ana-sayfa .shutterstock_2471252171 {
+  bottom: calc(45.54% - 114px);
+  height: 250px;
+  object-fit: cover;
+  position: absolute;
+  right: calc(31.57% - 138px);
+  width: 437px;
+}
+
+.ana-sayfa .our-blog {
+  height: 37px;
+  left: calc(43.26% - 66px);
+  letter-spacing: 0;
+  line-height: 22px;
+  position: absolute;
+  text-align: center;
+  top: calc(43.79% - 16px);
+  white-space: nowrap;
+  width: 152px;
+}
+
+.ana-sayfa .stay-informed-with-t {
+  height: 18px;
+  left: calc(40.96% - 275px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  text-align: center;
+  top: calc(45.51% - 8px);
+  white-space: nowrap;
+  width: 672px;
+}
+
+.ana-sayfa .what-is-hysterectomy {
+  bottom: calc(36.56% - 29px);
+  height: 80px;
+  left: 278px;
+  letter-spacing: 0;
+  line-height: 30px;
+  position: absolute;
+  white-space: nowrap;
+  width: 401px;
+}
+
+.ana-sayfa .uterus-sparing-alter {
+  bottom: calc(36.56% - 29px);
+  height: 80px;
+  left: calc(41.14% - 163px);
+  line-height: 30px;
+  white-space: nowrap;
+  width: 397px;
+}
+
+.ana-sayfa .recovery-after-hyste {
+  bottom: calc(36.56% - 29px);
+  height: 80px;
+  letter-spacing: 0;
+  line-height: 30px;
+  position: absolute;
+  right: calc(32.96% - 133px);
+  white-space: nowrap;
+  width: 402px;
+}
+
+.ana-sayfa .group-101 {
+  background: linear-gradient(256.63deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  bottom: calc(33.15% - 10px);
+  height: 29px;
+  left: 278px;
+  position: absolute;
+  width: 122px;
+}
+
+.ana-sayfa .group-102 {
+  background: linear-gradient(256.63deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  bottom: calc(33.15% - 10px);
+  height: 29px;
+  left: calc(35.69% - 44px);
+  position: absolute;
+  width: 122px;
+}
+
+.ana-sayfa .group-103 {
+  background: linear-gradient(256.63deg, #ac2a73 0%, #dc1f2a 100%);
+  border-radius: 15px;
+  bottom: calc(33.15% - 10px);
+  height: 29px;
+  position: absolute;
+  right: calc(42.00% - 51px);
+  width: 122px;
+}
+
+.ana-sayfa .frequently-askedquestions {
+  height: 88px;
+  left: calc(21.94% - 68px);
+  letter-spacing: 0;
+  line-height: 49px;
+  position: absolute;
+  top: 271px;
+  white-space: nowrap;
+  width: 311px;
+}
+
+.ana-sayfa .find-quick-answers-t {
+  height: 88px;
+  left: calc(22.34% - 75px);
+  letter-spacing: 0;
+  line-height: 35px;
+  position: absolute;
+  top: calc(18.80% - 17px);
+  width: 336px;
+}
+
+.ana-sayfa .group-118 {
+  height: 438px;
+  position: absolute;
+  right: calc(43.33% - 260px);
+  top: 144px;
+  width: 601px;
+}
+
+.ana-sayfa .rectangle-106 {
+  -webkit-backdrop-filter: blur(18.08px) brightness(120.36%);
+  backdrop-filter: blur(18.08px) brightness(120.36%);
+  height: 237px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.ana-sayfa .rectangle-107 {
+  -webkit-backdrop-filter: blur(18.08px) brightness(120.36%);
+  backdrop-filter: blur(18.08px) brightness(120.36%);
+  bottom: calc(34.55% - 18px);
+  height: 53px;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.ana-sayfa .rectangle-108 {
+  -webkit-backdrop-filter: blur(18.08px) brightness(120.36%);
+  backdrop-filter: blur(18.08px) brightness(120.36%);
+  bottom: calc(17.40% - 9px);
+  height: 53px;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.ana-sayfa .rectangle-109 {
+  -webkit-backdrop-filter: blur(18.08px) brightness(120.36%);
+  backdrop-filter: blur(18.08px) brightness(120.36%);
+  bottom: 0;
+  height: 53px;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.ana-sayfa .what-is-a-hysterectomy {
+  bottom: calc(36.19% - 7px);
+  height: 18px;
+  left: 50px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  white-space: nowrap;
+  width: 191px;
+}
+
+.ana-sayfa .how-long-does-recove {
+  bottom: calc(20.36% - 4px);
+  height: 18px;
+  left: 50px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  white-space: nowrap;
+  width: 394px;
+}
+
+.ana-sayfa .are-there-alternatives-to-hysterectomy {
+  bottom: 19px;
+  height: 18px;
+  left: 50px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  white-space: nowrap;
+  width: 303px;
+}
+
+.ana-sayfa .is-hysterectomy-a-safe-surgery {
+  height: 18px;
+  left: 50px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  top: 43px;
+  white-space: nowrap;
+  width: 247px;
+}
+
+.ana-sayfa .yes-hysterectomy-is {
+  color: var(--black);
+  font-family: var(--font-family-manrope);
+  font-size: var(--font-size-s);
+  font-weight: 400;
+  height: 91px;
+  left: 50px;
+  letter-spacing: 0;
+  line-height: 25px;
+  position: absolute;
+  top: calc(27.09% - 25px);
+  width: calc(100% - 110px);
+}
+
+.ana-sayfa .group-68-1 {
+  height: 29px;
+  position: absolute;
+  right: 51px;
+  top: 39px;
+  transform: rotate(135deg);
+  width: 29px;
+}
+
+.ana-sayfa .path-51-3 {
+  height: calc(100% + 5px);
+  left: -2px;
+  top: -3px;
+  transform: rotate(-315deg);
+  width: calc(100% + 5px);
+}
+
+.ana-sayfa .line-1-3 {
+  height: calc(100% + 5px);
+  left: -3px;
+  top: -3px;
+  transform: rotate(-315deg);
+  width: calc(100% + 5px);
+}
+
+.ana-sayfa .group-84 {
+  bottom: calc(35.45% - 10px);
+  height: 29px;
+  position: absolute;
+  right: 51px;
+  transform: rotate(-45.00deg);
+  width: 29px;
+}
+
+.ana-sayfa .path-51-1 {
+  height: calc(100% + 5px);
+  left: -2px;
+  top: -3px;
+  transform: rotate(-135deg);
+  width: calc(100% + 5px);
+}
+
+.ana-sayfa .line-1-1 {
+  height: calc(100% + 5px);
+  left: -3px;
+  top: -3px;
+  transform: rotate(-135deg);
+  width: calc(100% + 5px);
+}
+
+.ana-sayfa .group-85 {
+  bottom: calc(19.19% - 6px);
+  height: 29px;
+  position: absolute;
+  right: 51px;
+  transform: rotate(-45.00deg);
+  width: 29px;
+}
+
+.ana-sayfa .group-86 {
+  bottom: 12px;
+  height: 29px;
+  position: absolute;
+  right: 51px;
+  transform: rotate(-45.00deg);
+  width: 29px;
+}
+
+.ana-sayfa .group-172-1 {
+  bottom: calc(24.08% - 11px);
+  height: 47px;
+  left: calc(42.76% - 119px);
+  position: absolute;
+  width: 278px;
+}
+
+.ana-sayfa .group-174-1 {
+  bottom: calc(24.08% - 11px);
+  height: 47px;
+  position: absolute;
+  right: calc(37.45% - 104px);
+  width: 278px;
+}
+
+.ana-sayfa .group-173-1 {
+  bottom: calc(24.08% - 11px);
+  height: 47px;
+  left: calc(22.97% - 64px);
+  position: absolute;
+  width: 278px;
+}
+
+.ana-sayfa .ellipse {
+  background-color: var(--black);
+  border-radius: 3.5px;
+  height: 7px;
+  left: 0;
+  position: absolute;
+  width: 7px;
+}
+
+.ana-sayfa .group-47-5 {
+  bottom: calc(38.46% - 6px);
+  display: flex;
+  height: 16px;
+  position: absolute;
+}
+
+.ana-sayfa .line-1-4 {
+  object-fit: cover;
+  position: absolute;
+}
+
+.ana-sayfa .mask-group {
+  object-fit: cover;
+  position: absolute;
+  width: calc(100% - 278px);
+}
+
+.ana-sayfa .navbar-link {
+  height: calc(100% + 2px);
+  letter-spacing: 0;
+  line-height: 16px;
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+}
+
+.ana-sayfa .path-51-4 {
+  object-fit: cover;
+  position: absolute;
+}
+
+.ana-sayfa .rectangle-79-3 {
+  border-radius: 23px;
+  box-shadow: 0px 0px 20px #bc275862;
+  height: calc(100% - 1px);
+  left: 0;
+  opacity: 1.0;
+  position: absolute;
+  top: 1px;
+  width: calc(100% - 1px);
+}
+
+.ana-sayfa .text {
+  position: absolute;
+  white-space: nowrap;
+}
+
+.ana-sayfa .uterus-sparing {
+  letter-spacing: 0;
+  position: absolute;
+}
